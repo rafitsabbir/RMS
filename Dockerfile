@@ -2,7 +2,7 @@
 # Build the WAR first (./mvnw -B clean package), then: docker build -t rms .
 # The image holds no credentials: the JNDI DataSource reads RMS_DB_URL, RMS_DB_USER and RMS_DB_PASSWORD from the
 # container's environment at start-up (deploy/tomcat/rms.xml). Documents go to the /var/rms/docs volume.
-FROM tomcat:11.0-jre21-temurin@sha256:ee05c9b532b75b0de6155becbe072b3fab62727de44b2251bafd5bdb614d0dc0
+FROM tomcat:11.0-jre21-temurin@sha256:232b1d9d42f6a5d72a6be27d643223474c908881f84348de2053d36afc305890
 
 ENV RMS_DOC_DIR=/var/rms/docs
 
